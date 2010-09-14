@@ -1,1 +1,3 @@
-Welcome to the GroovyServer_test wiki!
+Welcome to the GroovyServer wiki!
+
+"homepage":http://kobo.github.com/groovyserv/
