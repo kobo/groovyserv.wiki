@@ -1,3 +1,4 @@
 Welcome to the GroovyServer wiki!
 
-"homepage":http://kobo.github.com/groovyserv/
+* [GroovyServ Home](http://kobo.github.com/groovyserv/)
+* [How to release](how_to_release)
